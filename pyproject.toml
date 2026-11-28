@@ -1,0 +1,13 @@
+[project]
+name = "abiextract-cli"
+version = "0.1.0"
+description = "Extract function selectors and event topics from ABI JSON files."
+requires-python = ">=3.10"
+authors = [{ name = "uq-ar" }]
+dependencies = []
+
+[project.scripts]
+abiextract = "abiextract:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
